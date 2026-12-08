@@ -1,0 +1,62 @@
+/* DreamBreakfast - estilos propios (paleta: 4 colores, fuentes: Pacifico y Poppins) */
+:root {
+  --crema: #FFF6EC;
+  --rosa: #F4B8C1;
+  --durazno: #F7C59F;
+  --cafe: #5A3E36;
+}
+* { box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; background-color: var(--crema); color: var(--cafe); margin: 0; }
+h1, h2, h3, .navbar-brand { font-family: 'Pacifico', cursive; color: var(--cafe); }
+h1 { margin-bottom: 1rem; }
+h2 { margin: 1.5rem 0 1rem; }
+a { color: var(--cafe); }
+a:hover { color: var(--rosa); }
+
+/* Menú (id + descendiente) */
+#menu-principal { background-color: var(--rosa); border-bottom: 3px solid var(--durazno); padding: 0.5rem 0; }
+#menu-principal .navbar-brand { font-size: 1.6rem; }
+#menu-principal .navbar-brand img { height: 40px; margin-right: 8px; }
+header .nav-link { color: var(--cafe); font-weight: 600; padding: 0.5rem 1rem; }
+header .nav-link:hover { color: #fff; background-color: var(--cafe); border-radius: 20px; }
+
+/* Hero */
+.hero { padding: 3rem 0; }
+.hero img { width: 100%; max-height: 420px; object-fit: cover; border: 4px solid var(--durazno); border-radius: 20px; }
+.btn-dream { background-color: var(--rosa); color: var(--cafe); border: 2px solid var(--cafe); border-radius: 30px; padding: 0.5rem 1.5rem; font-weight: 600; }
+.btn-dream:hover { background-color: var(--cafe); color: var(--crema); }
+
+/* Tarjetas */
+.tarjeta { position: relative; padding: 0; margin-bottom: 1.5rem; border: 2px solid var(--durazno); border-radius: 16px; background-color: #fff; overflow: hidden; height: 100%; }
+.tarjeta img { width: 100%; height: 220px; object-fit: cover; }
+.tarjeta .card-body { padding: 1rem; }
+.tarjeta .precio { font-weight: 600; }
+.fila-tarjetas > div:first-child .tarjeta { border-color: var(--rosa); border-width: 3px; }
+.fila-tarjetas > div:nth-child(even) .tarjeta { background-color: var(--crema); }
+.etiqueta-nuevo { position: absolute; top: 10px; right: 10px; background-color: var(--rosa); color: var(--cafe); font-weight: 600; font-size: 0.8rem; padding: 2px 10px; border-radius: 12px; border: 1px solid var(--cafe); }
+
+/* Nosotros */
+.contenido-nosotros img { width: 100%; border-radius: 16px; margin-bottom: 1rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; background-color: #fff; }
+th { background-color: var(--rosa); padding: 0.6rem; border: 1px solid var(--cafe); }
+td { padding: 0.6rem; border: 1px solid var(--durazno); }
+tbody tr:nth-child(even) { background-color: var(--crema); }
+.barra-lateral { background-color: var(--durazno); padding: 1.2rem; border-radius: 16px; border: 2px solid var(--cafe); }
+.barra-lateral li:first-child { font-weight: 600; }
+
+/* Contacto */
+address { margin-bottom: 1rem; line-height: 1.8; }
+.lista-horario { list-style: none; padding: 0; }
+.lista-horario li { padding: 0.3rem 0; border-bottom: 1px dashed var(--durazno); }
+.lista-horario li:first-child { font-weight: 600; }
+.imagen-mapa { width: 100%; border-radius: 16px; border: 3px solid var(--durazno); }
+.redes a { margin-right: 1rem; font-weight: 600; }
+
+/* Pie de página */
+footer { background-color: var(--cafe); color: var(--crema); padding: 1.5rem 0; margin-top: 3rem; text-align: center; }
+footer a { color: var(--durazno); }
+footer a:hover { color: var(--rosa); }
+
+/* Hover sencillo: borde en la imagen */
+.tarjeta img { border: 4px solid transparent; transition: border-color 0.3s ease; }
+.tarjeta:hover img { border-color: var(--rosa); }
